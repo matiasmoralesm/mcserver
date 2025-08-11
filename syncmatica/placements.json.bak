@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "52e417e7-41d9-404b-ac5c-f739c7319021",
+      "file_name": "C:\\Users\\matia\\AppData\\Roaming\\PrismLauncher\\instances\\1.21.7\\.minecraft\\schematics\\Bamboo farm with autocrafter-from-abfielder.litematic",
+      "display_name": "Bamboo farm with autocrafter",
+      "hash": "90377d70-107a-35be-828e-d5f8be351147",
+      "origin": {
+        "position": [
+          -161,
+          110,
+          -704
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "000d0d11-16fd-4316-a702-fb6ee5e7985e",
+        "name": "mmrlsm"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 3953
+    }
+  ]
+}
