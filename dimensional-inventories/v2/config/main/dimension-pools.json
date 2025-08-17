@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "data": {
+    "dimensionPools": [
+      {
+        "dimensions": [
+          "minecraft:overworld",
+          "minecraft:the_end",
+          "minecraft:the_nether"
+        ],
+        "id": "default",
+        "displayName": "default",
+        "gameMode": "SURVIVAL",
+        "progressAdvancements": true,
+        "incrementStatistics": true
+      },
+      {
+        "dimensions": [
+          "flatpack:flatworld"
+        ],
+        "id": "creative",
+        "displayName": "creative",
+        "gameMode": "CREATIVE",
+        "progressAdvancements": false,
+        "incrementStatistics": false
+      }
+    ]
+  }
+}
