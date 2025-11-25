@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "data": {
+    "experiencePoints": 42,
+    "score": 42,
+    "foodLevel": 12,
+    "saturationLevel": 0.0,
+    "exhaustion": 2.0179057,
+    "health": 20.0,
+    "statusEffects": []
+  }
+}
