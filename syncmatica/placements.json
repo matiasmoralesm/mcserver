@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "82d6ffb9-316c-4ee8-bbf8-346225cd4812",
+      "file_name": "C:\\Users\\Benja\\AppData\\Roaming\\.minecraft\\schematics\\Custom Crop Farm (4 modules with villagers)-from-abfielder.litematic",
+      "display_name": "grinder",
+      "hash": "7dfc17cc-b7da-3dd7-820a-88bb13a595fb",
+      "origin": {
+        "position": [
+          -120,
+          -60,
+          -25
+        ],
+        "dimension": "flatpack:flatworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "392dc307-e6b2-4408-9089-771f7fd0db92",
+        "name": "Benjha1313"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4189
+    }
+  ]
+}
