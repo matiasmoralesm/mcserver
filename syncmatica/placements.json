@@ -1,0 +1,48 @@
+{
+  "placements": [
+    {
+      "id": "ba2f8958-28bf-41fa-a6ab-1358655e3ae2",
+      "file_name": "C:\\Users\\matia\\AppData\\Roaming\\PrismLauncher\\instances\\1.21.10\\minecraft\\schematics\\sync\\Easy Iron Farm.litematic",
+      "display_name": "Unnamed",
+      "hash": "3fca5241-357b-39f7-bb00-1cc103abae5e",
+      "origin": {
+        "position": [
+          -202,
+          118,
+          -719
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "000d0d11-16fd-4316-a702-fb6ee5e7985e",
+        "name": "mmrlsm"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4325
+    },
+    {
+      "id": "82d6ffb9-316c-4ee8-bbf8-346225cd4812",
+      "file_name": "C:\\Users\\Benja\\AppData\\Roaming\\.minecraft\\schematics\\Custom Crop Farm (4 modules with villagers)-from-abfielder.litematic",
+      "display_name": "Unnamed",
+      "hash": "7dfc17cc-b7da-3dd7-820a-88bb13a595fb",
+      "origin": {
+        "position": [
+          -120,
+          -60,
+          -25
+        ],
+        "dimension": "flatpack:flatworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "392dc307-e6b2-4408-9089-771f7fd0db92",
+        "name": "Benjha1313"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4189
+    }
+  ]
+}
